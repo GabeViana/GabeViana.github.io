@@ -26,6 +26,14 @@ const certificados = [
         instituicao: "Santander Open Academy",
         ano: "2026",
         arquivo: "excel"
+    },
+
+    {
+        nome: "Python",
+        curso: "Curso de Fundamentos de Python 1",
+        instituicao: "Cisco Networking Academy",
+        ano: "2026",
+        arquivo: "python1"
     }
 
 ];
